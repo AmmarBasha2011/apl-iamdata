@@ -1,20 +1,20 @@
 {
-  "name": "iamdata",
-  "package": "iamdata",
-  "version": "1.0.0",
-  "title": "مكتبة iamdata — مكتبة iamdata للغة APL للغة APL",
-  "description": "مكتبة iamdata للغة APL. كلمات عربية للغة APL تلف حزمة iamdata.",
-  "entry": "iamdata_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iamdata"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iamdata"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iamdata"
+ "name": "iamdata",
+ "package": "iamdata",
+ "version": "1.0.0",
+ "title": "مكتبة iamdata للغة APL",
+ "description": "مكتبة iamdata للغة APL. كلمات عربية للغة APL تلف حزمة iamdata.",
+ "entry": "iamdata_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iamdata"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iamdata"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iamdata"
 }
