@@ -3,7 +3,7 @@
  "package": "iamdata",
  "version": "1.0.0",
  "title": "مكتبة iamdata للغة APL",
- "description": "مكتبة iamdata للغة APL. كلمات عربية للغة APL تلف حزمة iamdata.",
+ "description": "بيانات صلاحيات AWS من مستندات IAM بأسماء عربية: الإصدارات وتاريخ التحديث.",
  "entry": "iamdata_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
